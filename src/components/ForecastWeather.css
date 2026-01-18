@@ -1,0 +1,43 @@
+/* src/components/ForecastWeather.css */
+.forecast-weather {
+  background-color: #f4f4f9;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.forecast-weather h2 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.forecast-item {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin: 10px 0;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.forecast-item h3 {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.forecast-item .temperature {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff6f61;
+}
+
+.forecast-item .weather-description {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: #777;
+}
